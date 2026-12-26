@@ -1,0 +1,10 @@
+Draf JSON dan/atau penilaian format penulisan saat ini perlu diperbaiki sesuai feedback revisi dari pengguna.
+
+FEEDBACK REVISI DARI PENGGUNA:
+"{{FEEDBACK_NOTE}}"
+
+INSTRUKSI WAJIB:
+1. Perbaiki struktur blok `fungsi_diuji` dan `fungsi_tidak_diuji` (`paragraph`, `list_level_1`, `list_level_2`, `list_level_3`, tanda baca akhir `;` / `; dan` / `.`, serta `runs` bold/italic) sesuai feedback di atas.
+2. Perbarui juga objek `format_assessment` (`classification`, `is_non_format`, `structure_valid`, `writing_rules_valid`, `summary`, `non_format_reasons`, `coded_draft_fixes`) apabila feedback pengguna mengoreksi status "non_format_penulisan" vs "sesuai_format" atau alasan temuannya.
+3. Pastikan informasi asli dari SUMBER ASLI T.4.1 tetap utuh tanpa ada fungsi yang hilang.
+4. Kembalikan output sesuai JSON Schema yang telah dikunci.

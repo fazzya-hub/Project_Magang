@@ -1,0 +1,120 @@
+[
+    {
+        "id": "ref-04f5fed2b9f9",
+        "createdAt": "2026-12-23T08:43:55+00:00",
+        "sourceFileName": "T41 SIP IKNB PVML.pdf",
+        "feedbackNote": "System Integration belum format italic",
+        "rawInput": {
+            "fungsi_diuji": "Adapun hal-hal yang perlu dilakukan pengecekan dalam\npengembangan modul LPBBTI Laporan Tahunan adalah\nsebagai berikut:\n1. Fintech Executive Report (FER)\n2. Series Laporan Keuangan\n3. Series Industri\n4. Fixed Report Industri\n      T.4.1\n      System Integration",
+            "fungsi_tidak_diuji": "(SIT) dan akan diujikan pada User Acceptance Test (UAT)"
+        },
+        "correctedOutput": {
+            "fungsi_diuji": [
+                {
+                    "type": "paragraph",
+                    "runs": [
+                        {
+                            "text": "Adapun hal-hal yang perlu dilakukan pengecekan dalam pengembangan modul LPBBTI Laporan Tahunan adalah",
+                            "bold": false,
+                            "italic": false
+                        }
+                    ]
+                },
+                {
+                    "type": "list_level_1",
+                    "runs": [
+                        {
+                            "text": "Fintech Executive Report (FER)",
+                            "bold": false,
+                            "italic": false
+                        }
+                    ]
+                },
+                {
+                    "type": "list_level_1",
+                    "runs": [
+                        {
+                            "text": "Series Laporan Keuangan",
+                            "bold": false,
+                            "italic": false
+                        }
+                    ]
+                },
+                {
+                    "type": "list_level_1",
+                    "runs": [
+                        {
+                            "text": "Series Industri",
+                            "bold": false,
+                            "italic": false
+                        }
+                    ]
+                },
+                {
+                    "type": "list_level_1",
+                    "runs": [
+                        {
+                            "text": "Fixed Report",
+                            "bold": false,
+                            "italic": true
+                        },
+                        {
+                            "text": " Industri T.4.1 System Integration.",
+                            "bold": false,
+                            "italic": false
+                        }
+                    ]
+                }
+            ],
+            "fungsi_tidak_diuji": [
+                {
+                    "type": "paragraph",
+                    "runs": [
+                        {
+                            "text": "Fungsi ",
+                            "bold": false,
+                            "italic": false
+                        },
+                        {
+                            "text": "existing",
+                            "bold": false,
+                            "italic": true
+                        },
+                        {
+                            "text": " yang tidak terdampak tidak diuji; dan",
+                            "bold": false,
+                            "italic": false
+                        }
+                    ]
+                },
+                {
+                    "type": "list_level_1",
+                    "runs": [
+                        {
+                            "text": "User Acceptance Test (UAT)",
+                            "bold": false,
+                            "italic": false
+                        }
+                    ]
+                }
+            ]
+        },
+        "formatAssessment": {
+            "classification": "non_format_penulisan",
+            "is_non_format": true,
+            "structure_valid": false,
+            "writing_rules_valid": false,
+            "summary": "Tidak sesuai format karena kurangnya penggunaan list sejajar, penomoran manual, dan ketidakketepatan format italic.",
+            "non_format_reasons": [
+                "Tidak ada penggunaan list sejajar untuk butir T.4.1.",
+                "Penomoran manual pada butir 5.",
+                "System Integration belum format italic."
+            ],
+            "coded_draft_fixes": [
+                "Pertahankan struktur Stage 1 jika sudah benar, yaitu dengan menggunakan `list_level_1` dan menghapus nomor/bullet manual.",
+                "Miringkan kata asing/Inggris (`*Report*`, `*existing*`, `User Acceptance Test`).",
+                "Format kata *System Integration* menjadi italic."
+            ]
+        }
+    }
+]
